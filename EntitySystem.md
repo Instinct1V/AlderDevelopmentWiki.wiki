@@ -1,4 +1,3 @@
-# EntitySystem
 
 **Description:**
   The EntitySystem plugin gives server owners the ability to spawn in custom geometric models into Minecraft. These models can be custom textured to fit the model. Server owners can change the scale/size of a particular model in the config.yml file.
