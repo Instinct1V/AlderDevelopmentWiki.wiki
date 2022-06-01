@@ -1,0 +1,17 @@
+# EntitySystem
+
+**Description:**
+  The EntitySystem plugin gives server owners the ability to spawn in custom geometric models into Minecraft. These models can be custom textured to fit the model. Server owners can change the scale/size of a particular model in the config.yml file.
+
+***
+
+**Example Images:**
+
+
+***
+
+**Commands:**
+
+    `/entitysystem {create} {entity}` <-- Using this command admins may spawn in a new custom geometric entity. The {entity} field refers to the EntityID... EntityID's can be found with the example images above.
+
+    `/entitysystem {remove}` <-- Using this command admins may enter Remove mode. In this mode admins may tap on a custom geometric entity to remove it. After removing an entity the system will automatically exit you out of remove mode.
