@@ -12,7 +12,7 @@
 # Commands:
 
 `/entitysystem {create} {entity}`
-<-- Using this command admins may spawn in a new custom geometric entity. The {entity} field refers to the EntityID... EntityID's can be found with the example images above.
+<-- Using this command admins may spawn in a new custom geometric entity. The {entity} field refers to the EntityID... EntityID's with come with the plugin include Bench: `bench` and Lamppost: `lamp`.
 
 `/entitysystem {remove}`
 <-- Using this command admins may enter Remove mode. In this mode admins may tap on a custom geometric entity to remove it. After removing an entity the system will automatically exit you out of remove mode.
