@@ -1,6 +1,7 @@
 # Description:
   The ManaAPI plugin adds a second currency to servers. Mana can be granted to players by admins or the server. This plugin is an API meaning other plugins are built on it.. Like EconomyAPI. There is a TopMana leaderboard, mymana command, and placeholders using PlaceHolderAPI
 
+`DEPENDANCIES: PlaceHolderAPI`
 ***
 
 # Example Images:
