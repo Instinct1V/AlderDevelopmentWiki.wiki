@@ -4,7 +4,7 @@
 ***
 
 # Example Images:
-**_Images unavailable... _**
+**_Images unavailable..._**
 
 ***
 
