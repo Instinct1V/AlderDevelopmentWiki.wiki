@@ -6,7 +6,8 @@
 ***
 
 # Example Images:
-<img width="352" alt="Screen Shot 2022-06-03 at 11 10 24 AM" src="https://user-images.githubusercontent.com/25757555/171907698-d030a4b4-aa05-474a-9f29-4674806eb962.png">
+<img width="1440" alt="Screen Shot 2022-06-03 at 11 11 13 AM" src="https://user-images.githubusercontent.com/25757555/171910572-16efeae8-385c-4026-bfe6-a429f7dc07ac.png">
+<img width="550" alt="Screen Shot 2022-06-03 at 11 10 58 AM" src="https://user-images.githubusercontent.com/25757555/171910587-19e9ae32-eb33-49c5-b2a1-86baad0157e7.png">
 
 
 ***
