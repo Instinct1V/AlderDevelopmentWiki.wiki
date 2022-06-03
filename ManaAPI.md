@@ -19,5 +19,5 @@
 `/topmana`
 <-- Using this command players can view the leaderboard for most mana on the server
 
-`/setmana`
+`/setmana {player} {amount}`
 <-- Using this command admins can set a players mana
